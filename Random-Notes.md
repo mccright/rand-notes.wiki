@@ -1,4 +1,4 @@
-[My is at blog, Completosec Channel](http://completosec.wordpress.com "My Blog, Completosec Channel"). This page is just for random, transient notes.
+[My blog is at, Completosec Channel](http://completosec.wordpress.com "My Blog, Completosec Channel"). This page is just for random, transient notes.
 # Think About
 ### Topics
 * Infrastructure activity trails (identities, network, endpoints, flows, events/activities, geoIP).
