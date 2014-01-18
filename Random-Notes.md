@@ -1,7 +1,5 @@
-[My blog](http://completosec.wordpress.com "My Blog, Completosec Channel")
-
+[My is at blog, Completosec Channel](http://completosec.wordpress.com "My Blog, Completosec Channel"). This page is just for random, transient notes.
 # Think About
-
 ### Topics
 * Infrastructure activity trails (identities, network, endpoints, flows, events/activities, geoIP).
   * Risk detection ('IDS/IPS,' analysis, event correlation, alerting/alarming, reporting)
