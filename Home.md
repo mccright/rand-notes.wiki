@@ -1,3 +1,5 @@
+[My blog](http://completosec.wordpress.com "My Blog, Completosec Channel")
+
 # Think About
 
 ### Topics
@@ -13,3 +15,6 @@
 * Cloud (risk issues, required qualities, controls, 'transparency,' risk assessments)
 * Risk management governance.
 * Risk management leadership.
+
+----
+[My blog, Completosec Channel](http://completosec.wordpress.com "My Blog, Completosec Channel")
