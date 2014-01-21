@@ -14,5 +14,7 @@
 * Risk management governance.
 * Risk management leadership.
 
+---
+Is this a useful model? [http://www.five9.com/cloud-security-office](http://www.five9.com/cloud-security-office)
 ----
 [My blog, Completosec Channel](http://completosec.wordpress.com "My Blog, Completosec Channel")
