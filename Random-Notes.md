@@ -25,7 +25,7 @@ The ______ Security organization is responsible for securing our infrastructure,
 
 **Security Standards** — Secures our infrastructure by standards & guidelines established by the ISO 27001/27002, COBIT, PCI-DSS, and Cloud Security Alliance (CSA).
 
-**Access Control** — Our infrastructure and operations are regularly audited using the SSAE 16 (previously SAS 70) standard, which means we utilize stringent security and continuity controls such as two-factor authentication/access (badge and biometrics) at the perimeter of sensitive facilities like data center & supporting network rooms, 24/7 security monitoring, video monitoring, and more. We also use process safeguards to ensure that employee access is controlled appropriately.
+**Access Control** — Our infrastructure and operations are regularly audited using the SSAE 16 (previously SAS 70) standard, which means we utilize stringent identity, security and continuity controls such as two-factor authentication/access control including RSA SecurID at our network perimeter, and proximity card/badge plus biometrics at the perimeter of sensitive facilities like data center & supporting network rooms, along with 24/7 security monitoring, video monitoring, and more.  We also use process safeguards to ensure that employee access is controlled appropriately.
 
 **Security Patch Updates** — We update our systems based on our patch management policy and internal operating level agreements to ensure all systems have the very latest critical security and antivirus patches.
 
@@ -35,7 +35,7 @@ The ______ Security organization is responsible for securing our infrastructure,
 
 The applications that support all of our organization's operations incorporate security features that protect our customers‘ data in transit and at rest, and help prevent unauthorized access to our customers‘ sensitive information. 
 
-**User Access** — In our identity directories, user passwords are hashed, and password policies are configured to include requirements for complexity, expiration periods, password history, and user lockouts. In high-security situations, user access is also limited to whitelisted IP addresses. 
+**User Access** — In our identity directories, user passwords are hashed, and password policies are configured to include requirements for complexity, expiration periods, password history, and user lockouts. In high-security situations, user access is also limited to white-listed IP addresses. 
 
 **Data at Rest** — .
 
