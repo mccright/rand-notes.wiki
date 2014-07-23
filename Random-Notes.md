@@ -33,16 +33,18 @@ The ______ Security organization is responsible for securing our infrastructure,
 
 ### Application Security
 
-The applications that support all of our organization's operations incorporate security features that protect our customers‘ data in transit and at rest, and help prevent unauthorized access to our customers‘ sensitive information. 
+The applications that support all of our organization's operations incorporate security features that protect our customers‘ data in transit and at rest, and help prevent unauthorized access to our customers' sensitive information. 
 
 **User Access** — In our identity directories, user passwords are hashed, and password policies are configured to include requirements for complexity, expiration periods, password history, and user lockouts. In high-security situations, user access is also limited to white-listed IP addresses. 
 
-**Data at Rest** — .
+**Data at Rest** — Need some content here.
 
 **Data in Transit** — All data communications on untrusted networks are secured using protocols such as HTTPS, Secure FTP, and Secure RTP.
 
-Is this a useful model? [http://www.five9.com/cloud-security-office](http://www.five9.com/cloud-security-office)
+Is this a useful model? 
+[http://www.five9.com/cloud-security-office](http://www.five9.com/cloud-security-office)
 ----
+### Managing risk in the context of a long time-horizon.
 See the "Global Risks 2014 - Ninth Edition" Insight Report from the World Economic Forum.
 [http://www3.weforum.org/docs/WEF_GlobalRisks_Report_2014.pdf] (http://www3.weforum.org/docs/WEF_GlobalRisks_Report_2014.pdf)
 Especially part 2, pages 38-49.  It is a short read on risks associated with -- among other topics -- the way the Internet is evolving, risks associated with "trust," and "managing risk" in the context of a long time-horizon.
