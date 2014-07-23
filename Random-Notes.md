@@ -43,4 +43,8 @@ The applications that support all of our organization's operations incorporate s
 
 Is this a useful model? [http://www.five9.com/cloud-security-office](http://www.five9.com/cloud-security-office)
 ----
+See the "Global Risks 2014 - Ninth Edition" Insight Report from the World Economic Forum.
+[http://www3.weforum.org/docs/WEF_GlobalRisks_Report_2014.pdf] (http://www3.weforum.org/docs/WEF_GlobalRisks_Report_2014.pdf)
+Especially part 2, pages 38-49.  It is a short read on risks associated with -- among other topics -- the way the Internet is evolving, risks associated with "trust," and "managing risk" in the context of a long time-horizon.
+----
 [My blog, Completosec Channel](http://completosec.wordpress.com "My Blog, Completosec Channel")
