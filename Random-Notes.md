@@ -1,6 +1,21 @@
 [My blog is at, Completosec Channel](http://completosec.wordpress.com "My Blog, Completosec Channel"). This page is just for random, transient notes.
 # Think About
-### Topics
+### Application Security
+
+The applications that support all of our organization's operations incorporate security features that protect our customers‘ data in transit and at rest, and help prevent unauthorized access to our customers' sensitive information.
+
+We invest in secure software practices throughout the entire software development/acquisition lifecycle.  We train all members of the technical workforce about secure software concepts and activities, and support them with continuously-evolving reference materials and templates.  We ensure that security and risk management requirements are made explicit in business analysis and application architecture, that testing incorporate validation of those requirements, that formal security testing is performed against application source code (static code security analysis) and against deployed applications (dynamic security analysis), and that we maintain interfaces to receive feedback from a range of inputs.  A foundational goal of this work is to ensure that the applications hosting business activities resist hostile activities, emit safe outputs, and (as a last resort) fail in risk-appropriate ways.
+
+**User Access** — In our identity directories, user passwords are hashed, and password policies are configured to include requirements for complexity, expiration periods, password history, and user lockouts. In high-security situations, user access is also limited to those using strong, two-factor authentication, or/and white-listed endpoints/endpoint-configurations, white-listed geo-location(s), white-listed time-of-day, white-listed source IP addresses, and so on.  In some situations, for example, for some types of infrastructure and operations administrative roles, user access is limited to only those who have passed through a physical security perimeter at one of our secured corporate facilities.  
+
+**Data at Rest** — We encrypt a range of sensitive categories of data and carefully constrain access to the encryption keys.  We strictly control access to bulk private data to those having a formal business need to know and who have been approved by the company data owner/steward.  We store sensitive bulk data on platters that our company owns and manages, in state-of-the-art data center environments. (finish this...)
+
+**Data in Transit** — All non-public data communications on untrusted networks are secured using protocols such as HTTPS/TLS, Secure FTP, and Secure RTP.
+
+Is this a useful model? 
+Started from a list at: [http://www.five9.com/cloud-security-office](http://www.five9.com/cloud-security-office)
+
+### Other Topics
 * Infrastructure activity trails (identities, network, endpoints, flows, events/activities, geoIP).
   * Risk detection ('IDS/IPS,' analysis, event correlation, alerting/alarming, reporting)
 * Integrating risk management into the software development/acquisition/assembly life-cycle (traditional or any flavor of agile).
@@ -33,18 +48,6 @@ The ______ Security organization is responsible for securing our infrastructure,
 
 **Vulnerability Management** — Our real-time intrusion detection and vulnerability management software runs around the clock to immediately identify and respond to any threats
 
-### Application Security
-
-The applications that support all of our organization's operations incorporate security features that protect our customers‘ data in transit and at rest, and help prevent unauthorized access to our customers' sensitive information. 
-
-**User Access** — In our identity directories, user passwords are hashed, and password policies are configured to include requirements for complexity, expiration periods, password history, and user lockouts. In high-security situations, user access is also limited to white-listed IP addresses. 
-
-**Data at Rest** — Need some content here.
-
-**Data in Transit** — All data communications on untrusted networks are secured using protocols such as HTTPS, Secure FTP, and Secure RTP.
-
-Is this a useful model? 
-[http://www.five9.com/cloud-security-office](http://www.five9.com/cloud-security-office)
 
 ----
 ### Managing risk in the context of a long time-horizon.
