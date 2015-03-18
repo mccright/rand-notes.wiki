@@ -1,16 +1,22 @@
 [My blog is at, Completosec Channel](http://completosec.wordpress.com "My Blog, Completosec Channel"). This page is just for random, transient notes.
 # Review
 ### Utilities
-* Process Hacker: (http://processhacker.sourceforce.net "http://processhacker.sourceforce.net")
-* Sleuthkit & fls (the latest versions)
-* log2timeline toolkit
-* Super Timeline
-* SIFT Workstation [SANS Investigative Forensic Toolkit (SIFT) Workstation (VMWare Appliance)] (http://digital-forensics.sans.org/community/downloads "http://digital-forensics.sans.org/community/downloads") (Faster SIFT 3.0 Download and Install #DFIR #SIFT3
-* jobparser (https://github.com/sans-dfir/sift-files/blob/master/scripts/jobparser.py "https://github.com/sans-dfir/sift-files/blob/master/scripts/jobparser.py")
-* IOCFinder (http://www.mandiant.com/resources/download/ioc-finder/ "http://www.mandiant.com/resources/download/ioc-finder/") [Reference: (http://openioc.org/ "http://openioc.org/")
+* Process Hacker: [http://processhacker.sourceforce.net] (http://processhacker.sourceforce.net)
+* The Sleuth Kit® (TSK) & fls (the latest versions) [http://www.sleuthkit.org/sleuthkit/](http://www.sleuthkit.org/sleuthkit/) and [http://www.sleuthkit.org/sleuthkit/man/fls.html](http://www.sleuthkit.org/sleuthkit/man/fls.html)
+* log2timeline toolkit  [http://plaso.kiddaland.net/usage/log2timeline](http://plaso.kiddaland.net/usage/log2timeline) Reference: "Mastering the Super Timeline With log2timeline" [http://www.sans.org/reading-room/whitepapers/logging/mastering-super-timeline-log2timeline-33438](http://www.sans.org/reading-room/whitepapers/logging/mastering-super-timeline-log2timeline-33438)
+* Plaso [& Super Timeline] [http://plaso.kiddaland.net/](http://plaso.kiddaland.net/) Plaso (plaso langar að safna öllu) is the Python based back-end engine used by tools such as log2timeline for automatic creation of a super timelines. 
+* SIFT Workstation [SANS Investigative Forensic Toolkit (SIFT) Workstation (VMWare Appliance)] [http://digital-forensics.sans.org/community/downloads](http://digital-forensics.sans.org/community/downloads) "Faster SIFT 3.0 Download and Install #DFIR #SIFT3" [http://digital-forensics.sans.org/blog/2014/03/23/faster-sift-3-0-download-and-install-dfir-sift3](http://digital-forensics.sans.org/blog/2014/03/23/faster-sift-3-0-download-and-install-dfir-sift3) and "SANS Investigative Forensics Toolkit Documentation" [https://media.readthedocs.org/pdf/sift/latest/sift.pdf](https://media.readthedocs.org/pdf/sift/latest/sift.pdf) and [https://github.com/sans-dfir](https://github.com/sans-dfir)
+* jobparser [https://github.com/sans-dfir/sift-files/blob/master/scripts/jobparser.py](https://github.com/sans-dfir/sift-files/blob/master/scripts/jobparser.py)
+* IOCFinder [http://www.mandiant.com/resources/download/ioc-finder/](http://www.mandiant.com/resources/download/ioc-finder/) References: [http://openioc.org/](http://openioc.org/), "Investigating Indicators of Compromise In Your Environment With Latest Version of Redline" [https://www.mandiant.com/blog/investigating-indicators-compromise-environment-latest-version-redline/](https://www.mandiant.com/blog/investigating-indicators-compromise-environment-latest-version-redline/)
 * Redline: (http://www.mandiant.com/resources/download/redline "http://www.mandiant.com/resources/download/redline")
 * AuditParser (https://github.com/mandiant/AuditParser "https://github.com/mandiant/AuditParser")
-* triage-ir
+* triage-ir [https://code.google.com/p/triage-ir/](https://code.google.com/p/triage-ir/)  Reference: "Incident Response with Triage-ir"[https://isc.sans.edu/diary/Incident+Response+with+Triage-ir/18509](https://isc.sans.edu/diary/Incident+Response+with+Triage-ir/18509)
+* scapy [http://www.secdev.org/projects/scapy/](http://www.secdev.org/projects/scapy/) You interact with Scapy using Python code.
+* Fuzzers
+** taof [http://sourceforge.net/projects/taof/files/](http://sourceforge.net/projects/taof/files/) and 
+** jbrofuzz [https://github.com/twilsonb/jbrofuzz](https://github.com/twilsonb/jbrofuzz)
+** Sulley [https://github.com/OpenRCE/sulley](https://github.com/OpenRCE/sulley) and [http://www.fuzzing.org/wp-content/SulleyManual.pdf](http://www.fuzzing.org/wp-content/SulleyManual.pdf) and [http://www.fuzzing.org/](http://www.fuzzing.org/)
+* Paimei (Referse engineering toolkit) [https://github.com/OpenRCE/paimei](https://github.com/OpenRCE/paimei)
 
 # Think About
 ### Application Security
