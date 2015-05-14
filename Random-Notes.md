@@ -13,22 +13,22 @@
 * triage-ir [https://code.google.com/p/triage-ir/](https://code.google.com/p/triage-ir/)  Reference: "Incident Response with Triage-ir"[https://isc.sans.edu/diary/Incident+Response+with+Triage-ir/18509](https://isc.sans.edu/diary/Incident+Response+with+Triage-ir/18509)
 * scapy [http://www.secdev.org/projects/scapy/](http://www.secdev.org/projects/scapy/) You interact with Scapy using Python code.
 * Fuzzers
-    ** taof [http://sourceforge.net/projects/taof/files/](http://sourceforge.net/projects/taof/files/) and 
-    ** jbrofuzz [https://github.com/twilsonb/jbrofuzz](https://github.com/twilsonb/jbrofuzz)
-    ** Sulley [https://github.com/OpenRCE/sulley](https://github.com/OpenRCE/sulley) and [http://www.fuzzing.org/wp-content/SulleyManual.pdf](http://www.fuzzing.org/wp-content/SulleyManual.pdf) and [http://www.fuzzing.org/](http://www.fuzzing.org/)
+  * taof [http://sourceforge.net/projects/taof/files/](http://sourceforge.net/projects/taof/files/) and 
+  * jbrofuzz [https://github.com/twilsonb/jbrofuzz](https://github.com/twilsonb/jbrofuzz)
+  * Sulley [https://github.com/OpenRCE/sulley](https://github.com/OpenRCE/sulley) and [http://www.fuzzing.org/wp-content/SulleyManual.pdf](http://www.fuzzing.org/wp-content/SulleyManual.pdf) and [http://www.fuzzing.org/](http://www.fuzzing.org/)
 * Paimei (Referse engineering toolkit) [https://github.com/OpenRCE/paimei](https://github.com/OpenRCE/paimei)
 * Some OS X forensics References
-**A forensic evidence collection & analysis toolkit for OS X [http://yelp.github.io/osxcollector](http://yelp.github.io/osxcollector)
-*** OSXCollector: [https://github.com/Yelp/osxcollector](https://github.com/Yelp/osxcollector)
-*** OSXAuditor: [https://github.com/jipegit/OSXAuditor](https://github.com/jipegit/OSXAuditor)
-**Want to learn more about OS X forensics?
-*** Sarah Edward's mac4n6.com - The best presentations on Mac forensics [http://www.mac4n6.com/](http://www.mac4n6.com/).
-**A couple of other interesting tools:
-*** KnockKnock - KnockKnock is a command line python script that displays persistent OS X binaries that are set to execute automatically at each boot [https://github.com/synack/knockknock](https://github.com/synack/knockknock).
-*** Grr - Google Rapid Response: remote live forensics for incident response [https://github.com/google/grr](https://github.com/google/grr).
-*** osquery - SQL powered operating system instrumentation, monitoring, and analytics (https://github.com/facebook/osquery).
-*Related:
-**Apple Watch Forensics - A Quick Preview [http://www.mac4n6.com/blog/2015/5/13/apple-watch-forensics-a-quick-preview](http://www.mac4n6.com/blog/2015/5/13/apple-watch-forensics-a-quick-preview) and an associated presentation at [https://drive.google.com/open?id=0B_qgg13YkpypUHBKeUhYcG5Kakk&authuser=0](https://drive.google.com/open?id=0B_qgg13YkpypUHBKeUhYcG5Kakk&authuser=0)
+  * A forensic evidence collection & analysis toolkit for OS X [http://yelp.github.io/osxcollector](http://yelp.github.io/osxcollector)
+    * OSXCollector: [https://github.com/Yelp/osxcollector](https://github.com/Yelp/osxcollector)
+    * OSXAuditor: [https://github.com/jipegit/OSXAuditor](https://github.com/jipegit/OSXAuditor)
+  * Want to learn more about OS X forensics?
+    * Sarah Edward's mac4n6.com - The best presentations on Mac forensics [http://www.mac4n6.com/](http://www.mac4n6.com/).
+  * A couple of other interesting tools:
+    * KnockKnock - KnockKnock is a command line python script that displays persistent OS X binaries that are set to execute automatically at each boot [https://github.com/synack/knockknock](https://github.com/synack/knockknock).
+    * Grr - Google Rapid Response: remote live forensics for incident response [https://github.com/google/grr](https://github.com/google/grr).
+    * osquery - SQL powered operating system instrumentation, monitoring, and analytics (https://github.com/facebook/osquery).
+* Related:
+  * Apple Watch Forensics - A Quick Preview [http://www.mac4n6.com/blog/2015/5/13/apple-watch-forensics-a-quick-preview](http://www.mac4n6.com/blog/2015/5/13/apple-watch-forensics-a-quick-preview) and an associated presentation at [https://drive.google.com/open?id=0B_qgg13YkpypUHBKeUhYcG5Kakk&authuser=0](https://drive.google.com/open?id=0B_qgg13YkpypUHBKeUhYcG5Kakk&authuser=0)
 
 # Think About
 ### Application Security
@@ -61,39 +61,44 @@ Started from a list at: [http://www.five9.com/cloud-security-office](http://www.
 * Risk management leadership.
 
 ----
-Interesting related quote about metrics:
-"...measured data does not need to be perfect, provided that it contains the information required, is adequately correct and practically measurable."
+**Interesting related quote about metrics:** 
+
+     "...measured data does not need to be perfect, 
+      provided that it contains the information required, 
+      is adequately correct and practically measurable."
+
 From “Risk-Driven Security Metrics in Agile Software Development.” R.M.Savola, S.Fruhwirth, & A.Pietikainen, 06-28-2012, p. 1682, Journal of Universal Computer Science. [http://www.jucs.org/jucs_18_12/risk_driven_security_metrics/jucs_18_12_1679_1702_savola.pdf](http://www.jucs.org/jucs_18_12/risk_driven_security_metrics/jucs_18_12_1679_1702_savola.pdf)
 
 Also from the same paper/same page, a table of key security metric concepts:
-    +------------------------+---------------------------------------------+
-    |Security Objective (SO) | High-level statements of intent to counter  |
-    |                        | identified threats and/or satisfy identified|
-    |                        | security policies and/or assumptions.       |
-    +------------------------+---------------------------------------------+
-    |Security Requirement    | Requirement, stated in a standardized       |
-    |(SR)                    | language, that is meant to contribute to    |
-    |                        | achieving the SOs.                          |
-    +------------------------+---------------------------------------------+
-    |Security Control (SC)   | Means of managing risk, which can be        |
-    |                        | administrative, technical, management, or   |
-    |                        | legal in nature.                            |
-    +------------------------+---------------------------------------------+
-    |Security Correctness    | Assurance that security controls have been  |
-    |                        | correctly implemented in the SuI, and the   |
-    |                        | system, its components, interfaces, and the |
-    |                        | processed data meet the sec. requirements.  |
-    +------------------------+---------------------------------------------+
-    |Security Effectiveness  | Assurance that the stated SOs are met in the|
-    |                        | SuI and the expectations for resiliency in  |
-    |                        | the use environment are satisfied in the    |
-    |                        | presence of actual security risks.          |
-    +------------------------+---------------------------------------------+
-    |Security Efficiency     | Assurance that the adequate security quality|
-    |                        | has been achieved in the SuI, meeting the   |
-    |                        | resource, time and cost constraints.        |
-    +------------------------+---------------------------------------------+
-    "SuI" (System under Investigation)
+
+     +------------------------+---------------------------------------------+
+     |Security Objective (SO) | High-level statements of intent to counter  |
+     |                        | identified threats and/or satisfy identified|
+     |                        | security policies and/or assumptions.       |
+     +------------------------+---------------------------------------------+
+     |Security Requirement    | Requirement, stated in a standardized       |
+     |(SR)                    | language, that is meant to contribute to    |
+     |                        | achieving the SOs.                          |
+     +------------------------+---------------------------------------------+
+     |Security Control (SC)   | Means of managing risk, which can be        |
+     |                        | administrative, technical, management, or   |
+     |                        | legal in nature.                            |
+     +------------------------+---------------------------------------------+
+     |Security Correctness    | Assurance that security controls have been  |
+     |                        | correctly implemented in the SuI, and the   |
+     |                        | system, its components, interfaces, and the |
+     |                        | processed data meet the sec. requirements.  |
+     +------------------------+---------------------------------------------+
+     |Security Effectiveness  | Assurance that the stated SOs are met in the|
+     |                        | SuI and the expectations for resiliency in  |
+     |                        | the use environment are satisfied in the    |
+     |                        | presence of actual security risks.          |
+     +------------------------+---------------------------------------------+
+     |Security Efficiency     | Assurance that the adequate security quality|
+     |                        | has been achieved in the SuI, meeting the   |
+     |                        | resource, time and cost constraints.        |
+     +------------------------+---------------------------------------------+
+     "SuI" (System under Investigation)
 
 Additional model:
 
