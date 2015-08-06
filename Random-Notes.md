@@ -122,11 +122,11 @@ The ______ Security organization is responsible for securing our infrastructure,
 ----
 ### Managing risk in the context of a long time-horizon.
 See the "Global Risks 2014 - Ninth Edition" Insight Report from the World Economic Forum.
-[http://www3.weforum.org/docs/WEF_GlobalRisks_Report_2014.pdf] (http://www3.weforum.org/docs/WEF_GlobalRisks_Report_2014.pdf "Global Risks 2014 - Ninth Edition")
+[http://www3.weforum.org/docs/WEF_GlobalRisks_Report_2014.pdf] (http://www3.weforum.org/docs/WEF_GlobalRisks_Report_2014.pdf)
 
 Especially part 2, pages 38-49.  It is a short read on risks associated with -- among other topics -- the way the Internet is evolving, risks associated with "trust," and "managing risk" in the context of a long time-horizon.
 
 And more recently:
-[http://www3.weforum.org/docs/WEF_Global_Risks_2015_Report15.pdf](http://www3.weforum.org/docs/WEF_Global_Risks_2015_Report15.pdf "Global Risks 2015 - Tenth Edition")
+"Global Risks 2015 - Tenth Edition" [http://www3.weforum.org/docs/WEF_Global_Risks_2015_Report15.pdf](http://www3.weforum.org/docs/WEF_Global_Risks_2015_Report15.pdf)
 ----
 [My blog, Completosec Channel](http://completosec.wordpress.com "My Blog, Completosec Channel")
