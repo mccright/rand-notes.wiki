@@ -15,7 +15,10 @@
 * Fuzzers
   * taof [http://sourceforge.net/projects/taof/files/](http://sourceforge.net/projects/taof/files/) and 
   * jbrofuzz [https://github.com/twilsonb/jbrofuzz](https://github.com/twilsonb/jbrofuzz)
-  * Sulley [https://github.com/OpenRCE/sulley](https://github.com/OpenRCE/sulley) and [http://www.fuzzing.org/wp-content/SulleyManual.pdf](http://www.fuzzing.org/wp-content/SulleyManual.pdf) and [http://www.fuzzing.org/](http://www.fuzzing.org/)
+  * Sulley [https://github.com/OpenRCE/sulley](https://github.com/OpenRCE/sulley) and [http://www.fuzzing.org/wp-content/SulleyManual.pdf](http://www.fuzzing.org/wp-content/SulleyManual.pdf) and [http://www.fuzzing.org/](http://www.fuzzing.org/)  
+* Open-source .NET assembly browser and decompilers:  
+  * IlSpy [http://ilspy.net/](http://ilspy.net/)  
+  * dnSpy, forked from ILSpy [https://github.com/0xd4d/dnSpy](https://github.com/0xd4d/dnSpy)  
 * Paimei (Referse engineering toolkit) [https://github.com/OpenRCE/paimei](https://github.com/OpenRCE/paimei)
 * Some OS X forensics References
   * A forensic evidence collection & analysis toolkit for OS X [http://yelp.github.io/osxcollector](http://yelp.github.io/osxcollector)
