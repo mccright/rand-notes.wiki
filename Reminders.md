@@ -28,3 +28,6 @@ I know this is not the most safe configuration.  I use xampp infrequently to fig
 
 `$cfg['Servers'][$i]['password'] = 'TheNewPasswordHere';`  
 
+## List all the Windows Domain Controllers and Sites within a given Domain  
+At a command prompt:
+`nltest /DCLIST:<domainName>`  
