@@ -31,3 +31,9 @@ I know this is not the most safe configuration.  I use xampp infrequently to fig
 ## List all the Windows Domain Controllers and Sites within a given Domain  
 At a command prompt:  
 `c:\windows\system32\nltest.exe /DCLIST:<domainName>`  
+
+## Using tcpdump  
+* "A tcpdump Primer with Examples." [https://danielmiessler.com/study/tcpdump/](https://danielmiessler.com/study/tcpdump/)  
+* "Tcpdump usage examples." [http://www.rationallyparanoid.com/articles/tcpdump.html](http://www.rationallyparanoid.com/articles/tcpdump.html)  
+* Network Traffic Analysis [http://sleepyhead.de/howto/?href=network#traffic](http://sleepyhead.de/howto/?href=network#traffic)  
+* And a close relative, tstat, "TCP STatistic and Analysis Tool." [http://tstat.tlc.polito.it/](http://tstat.tlc.polito.it/)  
