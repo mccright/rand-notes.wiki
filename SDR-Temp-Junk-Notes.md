@@ -196,20 +196,20 @@ unixcw  Set of utilities for Morse Code
 
 urh -- The Universal Radio Hacker is a software for investigating unknown wireless protocols. https://github.com/jopohl/urh  
 
-gqrx -- Gqrx is a software defined radio receiver powered by the GNU Radio SDR framework and the Qt graphical toolkit.  
+gqrx -- Gqrx is a software defined radio receiver powered by the GNU Radio SDR framework and the Qt graphical toolkit.    
 
-
-
-
-***From dmesg***
-[    1.664555] uhci_hcd 0000:00:1d.0: new USB bus registered, assigned bus number 3
-[    1.664660] usb usb3: New USB device found, idVendor=1d6b, idProduct=0001
-[    1.664662] usb usb3: New USB device strings: Mfr=3, Product=2, SerialNumber=1
-[    1.664664] usb usb3: Product: UHCI Host Controller
-[    1.664666] usb usb3: Manufacturer: Linux 4.9.0-kali4-686-pae uhci_hcd
-[    1.664668] usb usb3: SerialNumber: 0000:00:1d.0
-[    1.665024] hub 3-0:1.0: USB hub found
-...
+  
+  
+  
+***From dmesg***  
+[    1.664555] uhci_hcd 0000:00:1d.0: new USB bus registered, assigned bus number 3  
+[    1.664660] usb usb3: New USB device found, idVendor=1d6b, idProduct=0001  
+[    1.664662] usb usb3: New USB device strings: Mfr=3, Product=2, SerialNumber=1  
+[    1.664664] usb usb3: Product: UHCI Host Controller  
+[    1.664666] usb usb3: Manufacturer: Linux 4.9.0-kali4-686-pae uhci_hcd  
+[    1.664668] usb usb3: SerialNumber: 0000:00:1d.0  
+[    1.665024] hub 3-0:1.0: USB hub found  
+...  
 [    2.288075] usb 3-2: new full-speed USB device number 2 using uhci_hcd  
 [    2.416164] usb 3-2: device descriptor read/64, error -71  
 [    2.652159] usb 3-2: device descriptor read/64, error -71  
