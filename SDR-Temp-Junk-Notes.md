@@ -106,4 +106,99 @@ See the section: “Windows SDR Software Package”
  This repository contains the history of the pci.ids file, which is automatically generated from the PCI ID Database at http://pci-ids.ucw.cz/: https://github.com/pciutils/pciids   
 https://answers.microsoft.com/en-us/windows/forum/windows_10-hardware/realtek-rtl2832u-tv-usb-dongle-not-working-with/d464f6e4-426a-4cde-bbee-0d270659af30?auth=1  
 
+***SDR on Linux***  
+Get started using a NooElec NESDR SMArt on a computer running Ubuntu 17.04.  
+  
+The first thing to do after you have your NESDR SMArt plugged into your Ubuntu computer is to run the command lsusb.     This will list all of the USB devices attached to the computer.  
+If things are working as they should be, you will see the NESDR SMArt listed as:   
+Realtek Semiconductor Corp. RTL2838 DVB-T.   
+  
+The DVB-T is the telling part. It means that the operating system has recognized the device and loaded, what it believes to be, the correct driver, since the default use of the device is to receive television broadcasts.  
+   
+Confirm this using the command:   
+  
+lsmod | grep dvb  
+  
+... which lists the loaded modules (drivers) and filters them to just show the ones that have the letters dvb in them.    
+  
+What we need to do now is remove those modules (drivers) and load the ones dedicated to using the device as an SDR.
+We start by “blacklisting” the default drivers. This is done by editing the file  
+ 
+/etc/modprobe.d/blacklist-dvb.conf  
+  
+Add the following to the file:   
+blacklist dvb_usb_rtl28xxu  
+, save, and close it  
+  
+rtl_fm -f 95.3e6 -M wbfm -s 200000 -r 48000 – | aplay -r 48k -f S16_LE  
+  
+To install the current Osmocom library for rtl-sdr under Linux one can use the following set of commands:  
+  
+   rm -r /usr/src/rtl-sdr*  
+   cd /usr/src  
+   git clone git://git.osmocom.org/rtl-sdr.git  
+   mkdir build  
+   cd build  
+   cmake ../rtl-sdr  
+   make  
+   make install  
+  
+Two routines need to be changed to get the results demonstrated on this page: librtlsdr.c and tuner_e4k.c. October 18 2012 they differ from the original library as can be seen in this diff file: linrad-oct18.diff (10267 bytes) The diff might be useful to get the Linrad modifications into newer versions of the library. The source code of the modified library as of Oct 18 2012 is contained here rtl-sdr-linrad1.tbz (875606 bytes)  
+  
+  
+rtl_test  
+rtl_sdr  
+rtl_tcp  
+  
+Example: to start a tcp erver with default parameters of tuning to 88.5Mhz and sample rate of 2.4Mhz
+https://inst.eecs.berkeley.edu/~ee123/fa12/rtl_sdr.html  
+  
+>> rtl_tcp -s 2400000 -f 88500000  
+Found 1 device(s).  
+Found Elonics E4000 tuner  
+Using ezcap USB 2.0 DVB-T/DAB/FM dongle  
+Tuned to 88500000 Hz.  
+listening...   
+Use the device argument 'rtl_tcp=127.0.0.1:1234' in OsmoSDR (gr-osmosdr) source to receive samples in GRC and control rtl_tcp parameters (frequency, gain, ...).  
+https://inst.eecs.berkeley.edu/~ee123/fa12/rtl_sdr.html  
+
+Using rtl_sdr to capture to a file  
+Example: to tune to 88.5Mhz and set the sample rate to 2.4Mhz use:  
+  
+>> rtl_sdr  -s 2400000 -f 88500000  capture.bin  
+Use crtl-c to break the capture. Warning… the file will grow very quickly.  
+  
+Because of the automatic gain, in many cases the first couple of seconds of capture will not be useful. You should therefore discard them. An alternative is to use manual gain, but you have to be careful not to overrange when the signal is strong. The Supported gain values (18): -1.0 1.5 4.0 6.5 9.0 11.5 14.0 16.5 19.0 21.5 24.0 29.0 34.0 42.0 43.0 45.0 47.0 49.0.  
+  
+Example: to tune to 88.5Mhz and set the sample rate to 2.4Mhz and maximum gain use:  
+  
+>> rtl_sdr -s 2400000 -f 88500000 -g 49.0  capture.bin  
+https://inst.eecs.berkeley.edu/~ee123/fa12/rtl_sdr.html  
+
+
+gqrx  /bin/gqrx  
+
+quisk /bin/quisk  
+
+gnu-radio  
+
+gr-rds GNU Radio FM RDS Receiver  
+
+grig  A Ham Radio Control GUI  
+
+idp  IBP beacons http://www.ncdxf.org/beacons.html  
+
+tlp-rdw Radio Device Wizard for TLP  
+
+tucnak2  VHF/UHF/SHF log for ham radio contests.  
+
+unixcw  Set of utilities for Morse Code  
+
+urh -- The Universal Radio Hacker is a software for investigating unknown wireless protocols. https://github.com/jopohl/urh  
+
+gqrx -- Gqrx is a software defined radio receiver powered by the GNU Radio SDR framework and the Qt graphical toolkit.  
+
+
+
+
 
