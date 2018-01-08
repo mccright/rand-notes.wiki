@@ -10,7 +10,8 @@ Try SDRSharp, SDRConsole, CubicSDR, SDR#, SDR-Radio, HDSDR, Unitrunker, & For ai
 •	SDRConsole  
 •	CubicSDR  
 •	SDR#  
-•	SDR-Radio   
+•	SDR-Radio: http://www.sdr-radio.com/Software/Downloads/  
+•	RTL SDR drivers & tools for SDR-Radio & Console: https://drive.google.com/drive/folders/0B4ImLhg3WKL5fnhRalBOVU8wVmFma1ZzR25LVEZYR0RBMzBwTFh6M0psbkZOei03ZVBDeTQ    
 •	HDSDR  
 •	PDW (Paging decoder for monitoring POCSAG, FLEX, ACARS, MOBITEX & ERMES pager traffic): http://www.discriminator.nl/pdw/index-en.html and https://github.com/Discriminator/PDW  
 •	Unitrunker: http://www.unitrunker.com/ (pager RF-to-text?).  Manuals at: http://utahradio.org/mediawiki/index.php/UniTrunker_Guide and http://www.unitrunker.com/windows.html and http://www.unitrunker.com/realtek.html  
