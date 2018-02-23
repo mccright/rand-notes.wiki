@@ -131,9 +131,15 @@ Especially part 2, pages 38-49.  It is a short read on risks associated with -- 
 
 Also: 
 "Global Risks 2015 - Tenth Edition" [http://www3.weforum.org/docs/WEF_Global_Risks_2015_Report15.pdf](http://www3.weforum.org/docs/WEF_Global_Risks_2015_Report15.pdf). 
-
-And more recently: 
-"Global Risks 2016 - Eleventh Edition" [http://www3.weforum.org/docs/GRR/WEF_GRR16.pdf](http://www3.weforum.org/docs/GRR/WEF_GRR16.pdf)  
-
-----
+  
+And for 2016: 
+"Global Risks 2016 - 11th Edition" [http://www3.weforum.org/docs/GRR/WEF_GRR16.pdf] (http://www3.weforum.org/docs/GRR/WEF_GRR16.pdf)  
+  
+And for 2017: 
+"Global Risks 2017 - 12th Edition" [http://www3.weforum.org/docs/GRR17_Report_web.pdf](http://www3.weforum.org/docs/GRR17_Report_web.pdf)  
+  
+And most recently:  
+"The Global Risks Report 2018 - 13th Edition" [http://www3.weforum.org/docs/WEF_GRR18_Report.pdf](http://www3.weforum.org/docs/WEF_GRR18_Report.pdf)  
+  
+----  
 [My blog, Completosec Channel](http://completosec.wordpress.com "My Blog, Completosec Channel")
