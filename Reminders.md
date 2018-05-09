@@ -48,3 +48,21 @@ At a command prompt:
 * "Tcpdump usage examples." [http://www.rationallyparanoid.com/articles/tcpdump.html](http://www.rationallyparanoid.com/articles/tcpdump.html)  
 * Network Traffic Analysis [http://sleepyhead.de/howto/?href=network#traffic](http://sleepyhead.de/howto/?href=network#traffic)  
 * And a close relative, tstat, "TCP STatistic and Analysis Tool." [http://tstat.tlc.polito.it/](http://tstat.tlc.polito.it/)  
+
+## My QA or Functional Tester Asked About Adding Some 'Security' Testing  
+I have no ruby slippers to loan out.  I know of no easy way to transform a professional quality assurance tester into a security professional.  That said, I believe that there is often real value in having QA testers (especially those with easy to copy-and-morph automation) add some injection tests to their standard test suites.  If input strings like those below were successful then a form field or query parameter in an HTTP request is ineffectively validated or not validated at all, and if an XSS injection is successful the HTTP response has not been encoded.  Those are valuable vulnerabilities to identify as early as is possible.  Adding a few strings to a QA testers inputs is generally an inexpensive request.  So the economic and risk equations are attractive.  Here are some quick candidates for those inputs:
+```
+<video src=_ onloadstart=alert('XSS')>  
+<img src=x onerror=alert('XSS');>   
+<script>alert('XSS')</script>  
+<script>alert("XSS")</script>  
+<script>alert("XSS"); </script>  
+<button onClick="alert('XSS')">Click 4 Your Prize</button>   
+' or 'x'='x  
+' or '1'='1  
+' or 'x'='x' --  
+' or '1'='1' --  
+' or select @@innodb_version --   
+' or SELECT DISTINCT owner FROM all_tables; --  
+' or select versionnumber, version_timestamp from sysibm.sysversions; --  
+```  
