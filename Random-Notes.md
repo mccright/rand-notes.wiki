@@ -138,8 +138,11 @@ And for 2016:
 And for 2017: 
 "Global Risks 2017 - 12th Edition" [http://www3.weforum.org/docs/GRR17_Report_web.pdf](http://www3.weforum.org/docs/GRR17_Report_web.pdf)  
   
-And most recently:  
+And for 2018:  
 "The Global Risks Report 2018 - 13th Edition" [http://www3.weforum.org/docs/WEF_GRR18_Report.pdf](http://www3.weforum.org/docs/WEF_GRR18_Report.pdf)  
   
+And most recently:  
+"The Global Risks Report 2019 - 14th Edition" [http://www3.weforum.org/docs/WEF_Global_Risks_Report_2019.pdf](http://www3.weforum.org/docs/WEF_Global_Risks_Report_2019.pdf)  
+   
 ----  
 [My blog, Completosec Channel](http://completosec.wordpress.com "My Blog, Completosec Channel")
