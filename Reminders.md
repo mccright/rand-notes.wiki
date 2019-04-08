@@ -14,7 +14,7 @@ Modern Windows also has an option where you hold the Shift key down while select
 
 ## Searching for user details in Active Directory using PowerShell  
  * All the details that you are permitted to see:  
-     $user="<userName>"  
+     $user="\<userName\>"  
      Get-ADUser -Identity $user -Properties *  
 
 ## Setting the initial root password for a new Windows xampp install  
