@@ -14,11 +14,11 @@ Modern Windows also has an option where you hold the Shift key down while select
 
 ## Searching for user details in Active Directory using PowerShell  
  * If you know the login name: All the details that you are permitted to see  
-     $user="\<userName\>"  
-     Get-ADUser -Identity $user -Properties *  
+     `$user="\<userName\>"`  
+     `Get-ADUser -Identity $user -Properties *`  
  * If you only know the email address: All the details that you are permitted to see   
-     $emailAddr="<Email_Address\>"  
-     Get-ADUser -Filter {EmailAddress -eq $emailAddr} -Properties *  
+     `$emailAddr="<Email_Address\>"`  
+     `Get-ADUser -Filter {EmailAddress -eq $emailAddr} -Properties *`  
 
 ## Setting the initial root password for a new Windows xampp install  
 I know this is not the most safe configuration.  I use xampp infrequently to figure out to address some types of niche problems quickly, then blow it away.  
