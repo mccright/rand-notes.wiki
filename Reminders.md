@@ -21,7 +21,7 @@ Modern Windows also has an option where you hold the Shift key down while select
      `Get-ADUser -Filter {EmailAddress -eq $emailAddr} -Properties *`  
 ## Simple way to temporarily bypass PowerShell execution policy
  * From the run dialog (or command prompt) just execute “powershell –ExecutionPolicy Bypass” and it will start a PowerShell session that allows for running scripts and keeps the lowered permissions isolated to just the current running process.  
-      `PS> powershell –ExecutionPolicy Bypass [command] [parameters]`
+      `C:\> powershell –ExecutionPolicy Bypass [command] [parameters]`
 
 ## Temporary Disposable Email Address/Inbox Services  
  * Fake My Inbox: [https://www.fakemyinbox.com/](https://www.fakemyinbox.com/)  
