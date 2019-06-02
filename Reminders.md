@@ -19,6 +19,11 @@ Modern Windows also has an option where you hold the Shift key down while select
  * If you only know the email address: All the details that you are permitted to see   
      `$emailAddr="<Email_Address\>"`  
      `Get-ADUser -Filter {EmailAddress -eq $emailAddr} -Properties *`  
+  
+## List all the Windows Domain Controllers and Sites within a given Domain  
+At a command prompt:  
+`c:\windows\system32\nltest.exe /DCLIST:<domainName>`  
+  
 ## Simple way to temporarily bypass PowerShell execution policy
  * From the run dialog (or command prompt) just execute “powershell –ExecutionPolicy Bypass” and it will start a PowerShell session that allows for running scripts and keeps the lowered permissions isolated to just the current running process.  
       `C:\> powershell –ExecutionPolicy Bypass [command] [parameters]`
@@ -63,10 +68,6 @@ I know this is not the most safe configuration.  I use xampp infrequently to fig
 (5) Open the phpMyAdmin configuration file and put the password there as well.  My phpMyAdmin config file is at: D:\xampp\phpMyAdmin\config.inc.php.  
 
 `$cfg['Servers'][$i]['password'] = 'TheNewPasswordHere';`  
-
-## List all the Windows Domain Controllers and Sites within a given Domain  
-At a command prompt:  
-`c:\windows\system32\nltest.exe /DCLIST:<domainName>`  
 
 ## Using tcpdump  
 * "A tcpdump Primer with Examples." [https://danielmiessler.com/study/tcpdump/](https://danielmiessler.com/study/tcpdump/)  
