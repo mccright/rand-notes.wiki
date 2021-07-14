@@ -20,6 +20,12 @@ Modern Windows also has an option where you hold the Shift key down while select
  * If you only know the email address: All the details that you are permitted to see   
      `$emailAddr="<Email_Address\>"`  
      `Get-ADUser -Filter {EmailAddress -eq $emailAddr} -Properties *`  
+ * If you want to know information about the manager of a given user
+     `$user="\<userName\>"`  
+     `$mgrcn = Get-ADUser -Identity $user -Properties Manager | Select-Object -Property Manager`  
+     `$mgrcnstr = $mgrcn.Manager`  
+     `Get-ADUser -Filter {DistinguishedName -eq $mgrcnstr} -Properties DisplayName,UserPrincipalName,whenCreated,CanonicalName,City,LastLogonDate,mobile,MobilePhone,EmailAddress`  
+
   
 ## List all the Windows Domain Controllers and Sites within a given Domain  
 At a command prompt:  
